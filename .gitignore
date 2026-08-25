@@ -1,0 +1,29 @@
+# Dados brutos (grandes, reproduzíveis via data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Jupyter
+.jupyter/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/Agregados_por_setores_renda_responsavel_BR.csv
+data/raw/Agregados_por_distritos_renda_responsavel_BR_20260508_csv.zip
+notebooks/cache/
