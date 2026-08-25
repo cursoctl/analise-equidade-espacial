@@ -49,6 +49,20 @@ analise-equidade-espacial/
 
 O pipeline processou **1.988 setores censitários** válidos para a malha urbana e periurbana de Uberlândia, gerando os seguintes insights:
 
+### 🖼️ Visualizações Geradas
+
+<table>
+  <tr>
+    <td><img src="outputs/mapa_distancia_escolas.png" width="400" alt="Mapa de Distância às Escolas"/><br/><b>Mapa 1: Distância à Escola Mais Próxima</b></td>
+    <td><img src="outputs/mapa_renda.png" width="400" alt="Mapa de Renda Média por Setor"/><br/><b>Mapa 2: Renda Média por Setor Censitário</b></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="outputs/dispersao_renda_distancia.png" width="500" alt="Gráfico de Dispersão Renda vs Distância"/><br/>
+  <b>Gráfico 3: Dispersão e Tendência entre Renda Média e Distância Projetada</b>
+</p>
+
 ### 1. Resumo Estatístico Global
 - **Renda Média Setorial:** R\$ 3.872,27 (Mediana: R\$ 2.879,51).
 - **Proximidade Média da Escola Pública:** **758,35 metros**.
